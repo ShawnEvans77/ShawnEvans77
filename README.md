@@ -48,14 +48,4 @@ Before tutoring, I was a TA for two Java courses and a software engineering inte
 
 ---
 
-<details>
-<summary>🎲 <b>A few fun facts</b></summary>
-<br />
-
-- 99% of my students gave me positive end-of-semester evaluations as a TA.
-- maple's binary calculator is tested against **all 65,536** 8-bit input pairs. Every single one.
-- marnie will still find your Pokémon even if you spell it wrong. I'm a tutor, I get it.
-
-</details>
-
 <p align="center"><i>Brooklyn, NY</i></p>
