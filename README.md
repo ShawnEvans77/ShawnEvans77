@@ -30,6 +30,7 @@ Before tutoring, I was a TA for two Java courses and a software engineering inte
 
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
+| 🏆 **[futurestudy](https://github.com/kfranklyn7/Future-Study)** | An AI course planner that won **Best Use of Snowflake** at Brooklyn Hackday 2026 (MLH). I built it with two teammates. It maps all 172 Brooklyn College CS courses to their prerequisites, career paths, and free resources. A chat recommends courses based on what a student is interested in. | Snowflake Cortex AI · Python · Go · React |
 | 🌿 **[maple](https://cisc-1115.vercel.app/)** | A study site for Brooklyn College's intro Java course, made so students don't need to take pictures of messy chalkboards. It has ~60 worked exam questions and 5 interactive tools, including a step-through algorithm visualizer that highlights the running line of Java. | React · TypeScript · Vite · Vitest |
 | ⚡ **[marnie](https://github.com/ShawnEvans77/marnie-bot)** | A Pokémon-themed Discord bot with 17 commands, running 24/7 in Docker. It has fuzzy-matched Pokédex lookups and a timed *"Who's That Pokémon?"* game. A 15-member community uses it regularly. | Python · discord.py · Pillow · Docker |
 | 🧦 **[socks](https://github.com/ShawnEvans77/Socks)** | A CLI + local Flask app that lets my fellow tutors auto-generate their timesheets. It detects the pay period, handles split shifts and missed days, and outputs a finished, flattened PDF. | Python · Flask · SQLite · ReportLab |
