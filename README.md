@@ -22,21 +22,12 @@ Most of my projects started as a problem for people I know, such as my students,
 
 ---
 
-### What I'm working on
-
-These days I mostly work on [Socks](https://github.com/ShawnEvans77/Socks), a Windows app that fills in the timesheet PDF that Brooklyn College part-time workers hand in every two weeks. You save your weekly schedule once, and after that you only enter the days that were different. Socks then works out the hours, due date and payday.
-
-Socks fills in the college's own form with pypdf and ReportLab. The form has no room for two shifts in one day, so Socks draws both times diagonally in the same cell. Before it makes a PDF, it checks the schedule saved in SQLite again and rejects shifts that overlap or end before they start.
-
-For each new version, GitHub Actions runs the 169 tests and builds the installer. It then makes a real timesheet with the new build before it publishes the release. The installer doesn't need Python or an administrator password. You can [download Socks here](https://socks-download.vercel.app/).
-
----
-
 ### Other projects
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
 | **[Future-Study](https://github.com/kfranklyn7/Future-Study)** | Won MLH's Best Use of Snowflake prize at Brooklyn Hackday 2026, built with two teammates. It helps Brooklyn College students plan their CS courses. Our Python scrapers turned 19 bulletin PDFs and 91 syllabi into 13 Snowflake tables covering 172 courses. The app works out prerequisite rules that mix "and" with "or", so the degree map shows which courses a student can take next. | Python, Snowflake Cortex AI, Go, React |
+| **[Socks](https://github.com/ShawnEvans77/Socks)** | A Windows app that fills in the timesheet PDF Brooklyn College part-time workers hand in every two weeks. You save your weekly schedule once, then only enter the days that were different. Socks works out the hours, due date and payday. It draws two shifts in one day diagonally in the same cell, because the college's form has no room for them. It rejects shifts that overlap or end before they start. GitHub Actions builds the installer and publishes each release, and the app updates itself in one click without losing your data. | Python, Flask, React, TypeScript, SQLite, GitHub Actions |
 | **[Maple](https://cisc-1115.vercel.app/)** | A study site for CISC 1115, Brooklyn College's intro Java course. It has 58 questions from 5 past finals with worked solutions. I rewrote Java's printf and String methods in TypeScript and checked them against Java 25 output. Its algorithm visualizer highlights the line of Java that is running. | React, TypeScript, Vite, Vitest |
 | **[Marnie](https://github.com/ShawnEvans77/marnie-bot)** | A Discord bot with 21 commands that a 15-member server uses every day. It runs 24/7 in Docker on Render. It checks every lookup against local CSVs of 1,350 Pokémon, 936 moves, 2,222 items and 373 abilities, and it uses fuzzy matching to fix typos before it calls PokeAPI. | Python, discord.py, pandas, Pillow, Docker |
 
