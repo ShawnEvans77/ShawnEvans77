@@ -1,46 +1,75 @@
-<h1 align="center">Shawn Evans</h1>
-
 <p align="center">
-  <a href="https://shawnevans.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=CS+Tutor+at+Brooklyn+College;Currently+building+Socks;Open+to+software+engineering+roles" alt="CS tutor at Brooklyn College, currently building Socks, open to software engineering roles" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" />
+    <img src="assets/name-light.svg" alt="Shawn Evans" width="560" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://shawnevans.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/shawn85"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://shawnevans.vercel.app/Shawn_Evans_Resume.pdf"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+  Computer science tutor at Brooklyn College, looking for a software engineering role.
 </p>
 
----
+<p align="center">
+  <a href="https://shawnevans.vercel.app/">Portfolio</a> &nbsp;&nbsp;
+  <a href="https://shawnevans.vercel.app/Shawn_Evans_Resume.pdf">Resume</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shawn85/">LinkedIn</a> &nbsp;&nbsp;
+  <a href="mailto:shawnevans328@gmail.com">Email</a>
+</p>
 
-### About me
+## About me
 
-I graduated from Brooklyn College in May 2025 with a B.S. in computer science, and I now tutor computer science students there. Before that, I was a teaching assistant for two Java courses and a software engineering intern at Barclays. I'm looking for a software engineering role.
+I graduated from Brooklyn College in May 2025 with a B.S. in computer science, and I tutor computer science students there now. As a teaching assistant, I supported 60+ undergraduates across two Java courses and earned 99% positive evaluations. I also interned at Barclays, where my team built a tool that catches bad JavaScript function calls inside the company's code editor.
 
 Most of my projects started as a problem for people I know, such as my students, the other tutors and a Discord server I'm in.
 
----
+## Projects
 
-### Other projects
+### [Future-Study](https://github.com/kfranklyn7/Future-Study)
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Future-Study](https://github.com/kfranklyn7/Future-Study)** | Won MLH's Best Use of Snowflake prize at Brooklyn Hackday 2026, built with two teammates. It helps Brooklyn College students plan their CS courses. Our Python scrapers turned 19 bulletin PDFs and 91 syllabi into 13 Snowflake tables covering 172 courses. The app works out prerequisite rules that mix "and" with "or", so the degree map shows which courses a student can take next. | Python, Snowflake Cortex AI, Go, React |
-| **[Socks](https://github.com/ShawnEvans77/Socks)** | A Windows app that fills in the timesheet PDF Brooklyn College part-time workers hand in every two weeks. You save your weekly schedule once, then only enter the days that were different. Socks works out the hours, due date and payday. It draws two shifts in one day diagonally in the same cell, because the college's form has no room for them. It rejects shifts that overlap or end before they start. GitHub Actions builds the installer and publishes each release, and the app updates itself in one click without losing your data. | Python, Flask, React, TypeScript, SQLite, GitHub Actions |
-| **[Marnie](https://github.com/ShawnEvans77/marnie-bot)** | A Discord bot with 21 commands that a 15-member server uses every day. It runs 24/7 in Docker on Render. It checks every lookup against local CSVs of 1,350 Pokémon, 936 moves, 2,222 items and 373 abilities, and it uses fuzzy matching to fix typos before it calls PokeAPI. | Python, discord.py, pandas, Pillow, Docker |
-| **[Maple](https://cisc-1115.vercel.app/)** | A study site for CISC 1115, Brooklyn College's intro Java course. It has 58 questions from 5 past finals with worked solutions. I rewrote Java's printf and String methods in TypeScript and checked them against Java 25 output. Its algorithm visualizer highlights the line of Java that is running. | React, TypeScript, Vite, Vitest |
+**Won Best Use of Snowflake at Brooklyn Hackday 2026 (MLH), alongside two teammates.**
 
-There's more detail and screenshots on my [portfolio](https://shawnevans.vercel.app/).
+- Helps Brooklyn College students plan their computer science degree. An interactive map shows which courses they can take next.
+- Recommends courses from a student's interests and explains each pick, using Snowflake's Cortex Search and live AI ranking.
+- Loads the college's catalog, syllabi and degree maps into Snowflake with Python scrapers. The data covers all 172 computer science courses.
 
----
+Python, Snowflake Cortex AI, Go, React, TypeScript
 
-### Tools I use
+### [Socks](https://github.com/ShawnEvans77/Socks)
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,ts,js,c,cpp,react,vite,flask,sqlite,mongodb,docker,git,vercel&perline=7" alt="Java, Python, TypeScript, JavaScript, C, C++, React, Vite, Flask, SQLite, MongoDB, Docker, Git, Vercel" />
-  </a>
-</p>
+**A Windows app that fills out Brooklyn College's part-time timesheets. [Download it here](https://socks-download.vercel.app/).**
 
-<p align="center">Brooklyn, NY</p>
+- Makes a new timesheet in seconds. Workers save their weekly schedule once, then only enter the days that changed.
+- Works out the hours, due date and payday. It fills in the official PDF and handles split shifts, missed days and holidays.
+- Updates itself in one click and keeps all saved data. GitHub Actions builds and publishes each release.
+
+Python, Flask, React, TypeScript, SQLite, GitHub Actions
+
+### [Marnie](https://github.com/ShawnEvans77/marnie-bot)
+
+**A Discord bot for Pokémon fans. A 15-member community uses it daily. [Add her to a server](https://marnie-bot.onrender.com/).**
+
+- Looks up Pokémon, checks movesets and runs a guessing game. Fuzzy string matching catches typos in commands.
+- Answers questions and settles arguments in chat with AI-powered commands, built on the Anthropic API.
+- Shows whether she's online on her own website, which runs on React and a Flask API.
+
+Python, discord.py, Anthropic API, PokeAPI, Flask, React, Docker
+
+### [Maple](https://github.com/ShawnEvans77/cisc-1115)
+
+**A study site for CISC 1115, Brooklyn College's intro Java course. [Try it here](https://cisc-1115.vercel.app/).**
+
+- Gives students real past exam questions with worked solutions, so they know what to expect on the final.
+- Steps through searching and sorting algorithms on any array a student types in, and highlights the line of Java that is running.
+- Lets students try printf and String methods without installing Java. I rewrote those parts of Java in TypeScript.
+
+React, TypeScript, Vite, Vitest
+
+There are screenshots and more detail on my [portfolio](https://shawnevans.vercel.app/).
+
+## Technical skills
+
+**Languages:** Python, Java, JavaScript, TypeScript, HTML/CSS, C, C++, SQL
+
+**Libraries and frameworks:** React, Tailwind CSS, Vite, Vitest, pandas, NumPy, Flask, Jinja, discord.py, Pytest, unittest
+
+**Tools:** Git, Docker, SQLite, MongoDB, Render, Vercel, REST APIs, Claude Code, OpenAI Codex
